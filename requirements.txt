@@ -1,0 +1,10 @@
+# Versions of the published runs (Python 3.10.12, CUDA 12.8 wheels, RTX 2080 Ti).
+numpy==2.2.6
+torch==2.9.1
+tqdm==4.67.1
+# hologram simulation (PyXHolo)
+pyopencl==2025.2.7
+scipy==1.15.3
+Jinja2==3.1.6
+# tests
+pytest

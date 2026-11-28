@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hololoc"
+version = "1.0.0"
+description = "Single-particle 3D localization from simulated lensless holograms"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Gašper Škornik" }]
+dependencies = ["numpy", "torch", "tqdm"]
+
+[project.optional-dependencies]
+simulation = ["pyopencl", "scipy", "jinja2"]
+test = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

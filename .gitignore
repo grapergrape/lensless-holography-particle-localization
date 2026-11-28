@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+# data and outputs never belong in the repository
+data/
+runs/
+analysis/
+*.npy
+*.npz
+*.pt
+*.png
+# created by PyXHolo on import
+third_party/pyxholo/xholo/bin/
